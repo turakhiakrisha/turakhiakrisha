@@ -8,9 +8,8 @@ Data analysis caught my interest through working with numbers and spreadsheets �
 
 ### 🚀 Featured Project
 
-**[E-commerce Order Performance Dashboard]• https://github.com
-
-* An interactive Excel dashboard analyzing **891 cleaned orders** — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue trends, order status, and channel performance at a glance.
+**[E-Commerce Order Performance Dashboard](https://github.com)**
+* An interactive Excel dashboard analyzing **891 cleaned orders** ($942.3K revenue, $1,057.64 AOV) — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue trends, order fulfillment rates, and channel performance.
 
 ---
 
@@ -41,6 +40,5 @@ Data analysis caught my interest through working with numbers and spreadsheets �
 ---
 
 ### 📫 Let's Connect
-* **LinkedIn:** (https://www.linkedin.com/in/krisha-turakhia/) 
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/krisha-turakhia/)
 * **Email:** turakhiakrisha@gmail.com
-
