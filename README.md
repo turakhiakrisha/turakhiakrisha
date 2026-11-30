@@ -1,28 +1,45 @@
-### Hey, I'm Krisha 
+### Hey, I'm Krisha 👋
 
-Data analysis caught my interest through working with numbers and spreadsheets — it's where logic, storytelling, and problem-solving come together, and that's what drew me in.
+I'm a first-year **Computer Science (Co-op)** student specializing in **Data Science** at the **University of Guelph**, seeking **Winter 2028 Data Analyst / Business Intelligence co-op** opportunities.
 
-Ahead of starting my degree, I decided to get hands-on early: learning Excel from the ground up, earning certifications in data analytics fundamentals, and building real projects instead of just watching tutorials.
-
----
-
-**🚀 Featured Project**  
-[E-commerce Order Performance Dashboard](https://github.com/turakhiakrisha/Excel-Dashboard-)  
-An interactive Excel dashboard analyzing 891 cleaned orders — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue, order status, and channel performance at a glance.
-
-**🎓 Background**  
-Pursuing a Bachelor of Computer Science, starting soon
-
-**🛠️ Currently building skills in**  
-`Excel` `Power BI` `SQL` `Data Cleaning` `Dashboard Design`
-
-**📜 Certifications**  
-- Cisco Networking Academy — Data Analytics Essentials  
-- Tata Forage — Data Visualization: Empowering Business with Effective Insights
-
-**🎯 What I'm working toward**  
-Building a portfolio of real, hands-on data projects — starting with Excel fundamentals and expanding into AI-assisted analysis as I continue.
+Data analysis caught my interest through working with numbers and spreadsheets — it's where logic, storytelling, and problem-solving come together. Before starting university, I began building hands-on projects in Excel and earning foundational analytics credentials; now, I'm expanding those skills into programming, relational databases, and statistical analysis.
 
 ---
 
-📫 Let's connect: [LinkedIn](https://www.linkedin.com/in/krisha-turakhia/)
+### 🚀 Featured Project
+
+**[E-commerce Order Performance Dashboard](https://github.com)**
+* An interactive Excel dashboard analyzing **891 cleaned orders** — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue trends, order status, and channel performance at a glance.
+
+---
+
+### 🎓 Education
+* **Bachelor of Computing (Honours) — Computer Science Co-op** | *University of Guelph* (2026 – Present)
+  * **Area of Emphasis:** Data Science
+  * **Relevant Coursework:** Programming (C), Discrete Structures, Statistics I, Calculus I
+
+---
+
+### 🛠️ Technical Skills
+* **Data Analytics & BI:** Microsoft Excel (PivotTables, Power Query, XLOOKUP), Power BI, Data Cleaning, Dashboard Design
+* **Programming & Databases:** C, Python *(Pandas, NumPy — learning)*, SQL *(learning)*
+* **Tools & Environments:** Git, GitHub, Linux
+
+---
+
+### 📜 Certifications
+* **Cisco Networking Academy** — Data Analytics Essentials
+* **Tata Forage** — Data Visualization: Empowering Business with Effective Insights
+
+---
+
+### 🎯 Currently Working On
+* Building end-to-end **SQL + Power BI** and **Python** data analysis projects for my portfolio.
+* Strengthening my programming and statistical foundations ahead of my first co-op work term in **Winter 2028**.
+
+---
+
+### 📫 Let's Connect
+* **LinkedIn:** [://linkedin.com](https://linkedin.com) *(replace with your exact LinkedIn URL)*
+* **Email:** turakhiakrisha@gmail.com
+
