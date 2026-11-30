@@ -40,5 +40,5 @@ Data analysis caught my interest through working with numbers and spreadsheets â
 ---
 
 ### ğŸ“« Let's Connect
-* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/krisha-turakhia/)
+* **LinkedIn:** (https://www.linkedin.com/in/krisha-turakhia/)
 * **Email:** turakhiakrisha@gmail.com
