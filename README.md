@@ -40,6 +40,6 @@ Data analysis caught my interest through working with numbers and spreadsheets â
 ---
 
 ### ðŸ“« Let's Connect
-* **LinkedIn:** [://linkedin.com](https://linkedin.com) *(replace with your exact LinkedIn URL)*
+* **LinkedIn:** (https://www.linkedin.com/in/krisha-turakhia/) 
 * **Email:** turakhiakrisha@gmail.com
 
