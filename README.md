@@ -9,6 +9,7 @@ Data analysis caught my interest through working with numbers and spreadsheets �
 ### 🚀 Featured Project
 
 **[E-commerce Order Performance Dashboard](https://github.com)**
+
 * An interactive Excel dashboard analyzing **891 cleaned orders** — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue trends, order status, and channel performance at a glance.
 
 ---
