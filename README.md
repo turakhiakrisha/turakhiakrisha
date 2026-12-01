@@ -7,7 +7,7 @@ Data analysis caught my interest through working with numbers and spreadsheets �
 ---
 
 ### 🚀 Featured Project
-**[E-Commerce Order Performance Dashboard]**
+**E-Commerce Order Performance Dashboard**
 
 * An interactive Excel dashboard analyzing **891 cleaned orders** ($942.3K revenue, $1,057.64 AOV) — built with PivotTables, connected slicers, sparklines, and KPI cards to surface revenue trends, order fulfillment rates, and channel performance.
 
